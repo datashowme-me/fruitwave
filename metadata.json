@@ -1,0 +1,6 @@
+{
+  "name": "FruitWave - 体感切水果 & Chrome 插件",
+  "description": "基于 MediaPipe 视觉手势识别的高保真体感切水果游戏，支持手势挥砍、鼠标划动、多款刀光特效、禅意/狂热模式及一键打包 Chrome 扩展发布商店。",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

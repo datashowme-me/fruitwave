@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FruitWave - 隐私权政策 (Privacy Policy)</title>
+  <style>
+    :root {
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.7;
+      background: #09090b;
+      color: #e4e4e7;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: #18181b;
+      border: 1px solid #27272a;
+      border-radius: 16px;
+      padding: 36px 32px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    }
+    .header {
+      border-bottom: 1px solid #27272a;
+      padding-bottom: 20px;
+      margin-bottom: 24px;
+    }
+    h1 {
+      font-size: 26px;
+      font-weight: 800;
+      color: #34d399;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .date {
+      font-size: 13px;
+      color: #a1a1aa;
+      margin-top: 6px;
+    }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fafafa;
+      margin-top: 26px;
+      margin-bottom: 10px;
+    }
+    p, li {
+      font-size: 14.5px;
+      color: #d4d4d8;
+      margin-bottom: 12px;
+    }
+    ul {
+      padding-left: 20px;
+      margin-bottom: 16px;
+    }
+    .highlight-box {
+      background: rgba(16, 185, 129, 0.1);
+      border-left: 4px solid #10b981;
+      padding: 14px 18px;
+      border-radius: 6px;
+      margin: 20px 0;
+      font-size: 14px;
+      color: #a7f3d0;
+    }
+    .footer {
+      margin-top: 36px;
+      padding-top: 20px;
+      border-top: 1px solid #27272a;
+      font-size: 12px;
+      color: #71717a;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>🍉 FruitWave · 隐私权政策 (Privacy Policy)</h1>
+      <div class="date">生效日期：2026年11月 · 适用于 FruitWave Chrome 浏览器扩展</div>
+    </div>
+
+    <div class="highlight-box">
+      <strong>核心摘要：</strong>FruitWave 坚决捍卫用户隐私。游戏的所有视觉体感手势识别计算均在您的本地设备上通过 WebAssembly (MediaPipe) 实时进行，<strong>绝不采集、录制或向任何外部服务器上传视频流、照片或面部/手势生物数据</strong>。
+    </div>
+
+    <h2>1. 摄像头与体感权限 (Camera Feed &amp; Computer Vision)</h2>
+    <p>FruitWave 仅在您启动体感手势游戏时请求 <code>getUserMedia</code> 摄像头访问权限：</p>
+    <ul>
+      <li><strong>纯本地瞬态运算：</strong>视频帧由浏览器在本地内存中直接交由 Google MediaPipe 模型计算手掌关节点坐标，处理完毕即刻从内存释放。</li>
+      <li><strong>绝不上传与录制：</strong>扩展不会将任何摄像头图像、视频帧或手势坐标传输至互联网或云端服务器，亦不会存储到硬盘或网络云盘。</li>
+      <li><strong>随时关闭与备选：</strong>若您不希望开启摄像头，可随时在浏览器地址栏禁用权限，游戏将自动切换至鼠标、触控板及触屏划动模式，功能完全不受限。</li>
+    </ul>
+
+    <h2>2. 数据存储 (Local Storage &amp; Data Storage)</h2>
+    <ul>
+      <li>扩展仅使用浏览器的 <code>chrome.storage.local</code> 或 <code>localStorage</code> 存储游戏历史最高得分、玩家自选刀光皮肤偏好以及音效静音状态。</li>
+      <li>上述信息仅保存在用户本地浏览器配置文件中，绝不收集、跟踪或同步任何个人身份信息 (PII)。</li>
+    </ul>
+
+    <h2>3. 零第三方追踪与零网络传输 (Zero Trackers &amp; Zero External Traffic)</h2>
+    <ul>
+      <li>FruitWave <strong>不包含任何第三方广告 SDK、遥测分析脚本 (如 Google Analytics/Baidu Tongji) 或外部网络探针</strong>。</li>
+      <li>扩展本身完全离线自包含，不加载任何远程 JavaScript 或 WebAssembly 资源。</li>
+    </ul>
+
+    <h2>4. 遵守 Google Chrome 网上应用店开发者计划政策</h2>
+    <p>FruitWave 严格遵守 Google Chrome Web Store Developer Program Policies，包括但不限于：</p>
+    <ul>
+      <li><strong>单一用途原则 (Single Purpose)：</strong>仅提供切水果体感与鼠标划屏休闲游戏功能。</li>
+      <li><strong>最小权限原则 (Least Privilege)：</strong>仅申请运行所必需的权限，无任何多余的主机通配权限。</li>
+      <li><strong>禁止远程代码 (Zero Remote Code)：</strong>全部代码与模型在打包时全部内嵌。</li>
+    </ul>
+
+    <h2>5. 联系与支持 (Contact &amp; Support)</h2>
+    <p>如果您对本隐私政策有任何疑问或改进建议，可通过 GitHub 项目页面或应用支持链接与开发者取得联系。</p>
+
+    <div class="footer">
+      FruitWave Team · Fully Compliant with Chrome Web Store User Data Policy
+    </div>
+  </div>
+</body>
+</html>
